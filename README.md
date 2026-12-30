@@ -1,7 +1,5 @@
 # Processing Dataset Images Using Various Digital Processing Methods
 
-## 📌 Overview
-
 This project focuses on applying different **digital image processing techniques** to a dataset of images. The goal is to analyze, transform, and improve images using classical computer vision methods.
 
 Digital image processing involves using algorithms to analyze and manipulate images for better interpretation and quality enhancement.
